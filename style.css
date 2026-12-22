@@ -1,2 +1,16 @@
-body {
-    background-color: silver
+
+p{
+    color: purple;
+}
+body{
+    background-color: rgb(212, 243, 255);
+    display: grid;
+    justify-content: grid;
+    align-items: center;
+    height: 50vh;
+}
+h1{
+    color: rgb(135, 34, 63);
+    font-size: 18px;
+}
+   
