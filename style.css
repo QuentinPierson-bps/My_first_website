@@ -1,16 +1,23 @@
 
 p{
-    color: purple;
+    color: rgb(1, 37, 6);
+    
 }
 body{
-    background-color: rgb(212, 243, 255);
-    display: grid;
-    justify-content: grid;
+    background-color: rgb(231, 255, 15);
+    display: center;
+    justify-content: center;
     align-items: center;
     height: 50vh;
 }
 h1{
-    color: rgb(135, 34, 63);
-    font-size: 18px;
+    color: rgb(114, 2, 34);
+    font-size: 36px;
+}
+img{
+    margin: 100px;
+    display: center;
+    justify-content: center;
+    align-items: center;
 }
    
